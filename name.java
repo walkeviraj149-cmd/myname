@@ -1,5 +1,6 @@
 public class PrintName {
     public static void main(String[] args) {
-        System.out.println("viraj walke");
+        String name = "Viraj";
+        System.out.println("Hello, " + name + "!");
     }
 }
